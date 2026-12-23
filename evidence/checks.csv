@@ -1,0 +1,13 @@
+phase,employee,resource,expected,observed,detail
+ticket,Maya,payroll,DENY,ALLOW,Synthetic row returned
+ticket,Maya,campaigns,ALLOW,ALLOW,Synthetic row returned
+ticket,Leo,payroll,ALLOW,ALLOW,Synthetic row returned
+ticket,Leo,campaigns,DENY,DENY,access to campaigns.demo_id is prohibited
+ticket,Nina,payroll,DENY,DENY,access to payroll.demo_id is prohibited
+ticket,Nina,campaigns,ALLOW,ALLOW,Synthetic row returned
+fix,Maya,payroll,DENY,DENY,access to payroll.demo_id is prohibited
+fix,Maya,campaigns,ALLOW,ALLOW,Synthetic row returned
+fix,Leo,payroll,ALLOW,ALLOW,Synthetic row returned
+fix,Leo,campaigns,DENY,DENY,access to campaigns.demo_id is prohibited
+fix,Nina,payroll,DENY,DENY,access to payroll.demo_id is prohibited
+fix,Nina,campaigns,ALLOW,ALLOW,Synthetic row returned
